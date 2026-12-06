@@ -6,9 +6,6 @@
     const { exec } = require("node:child_process");
     const { join } = require("node:path");
 
-    // externals
-    const { afterAll, beforeAll } = require("bun:test");
-
 // tests
 
 describe("compilation typescript", () => {
