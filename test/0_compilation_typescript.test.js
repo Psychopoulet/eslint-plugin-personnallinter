@@ -13,7 +13,7 @@ describe("compilation typescript", () => {
     const compilationConfig = join(__dirname, "typescript", "tsconfig.json");
     const compilationTarget = join(__dirname, "typescript", "compilation.cjs");
 
-    before(() => {
+    beforeAll(() => {
 
         return new Promise((resolve) => {
 
@@ -27,7 +27,7 @@ describe("compilation typescript", () => {
 
     });
 
-    after(() => {
+    afterAll(() => {
 
         return new Promise((resolve) => {
 
